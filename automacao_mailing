@@ -1,0 +1,966 @@
+<?xml version="1.0"?><DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts" DTS:ExecutableType="SSIS.Package.2">
+<DTS:Property DTS:Name="PackageFormatVersion">3</DTS:Property>
+<DTS:Property DTS:Name="VersionComments"></DTS:Property>
+<DTS:Property DTS:Name="CreatorName">OI\OI346527</DTS:Property>
+<DTS:Property DTS:Name="CreatorComputerName">DSKCORPMG062975</DTS:Property>
+<DTS:Property DTS:Name="CreationDate" DTS:DataType="7">5/27/2025 2:59:58 PM</DTS:Property>
+<DTS:Property DTS:Name="PackageType">5</DTS:Property>
+<DTS:Property DTS:Name="ProtectionLevel">1</DTS:Property>
+<DTS:Property DTS:Name="MaxConcurrentExecutables">-1</DTS:Property>
+<DTS:Property DTS:Name="PackagePriorityClass">0</DTS:Property>
+<DTS:Property DTS:Name="VersionMajor">1</DTS:Property>
+<DTS:Property DTS:Name="VersionMinor">0</DTS:Property>
+<DTS:Property DTS:Name="VersionBuild">5</DTS:Property>
+<DTS:Property DTS:Name="VersionGUID">{CFB167AA-A904-4D93-A261-14D9F00D8601}</DTS:Property>
+<DTS:Property DTS:Name="EnableConfig">0</DTS:Property>
+<DTS:Property DTS:Name="CheckpointFileName"></DTS:Property>
+<DTS:Property DTS:Name="SaveCheckpoints">0</DTS:Property>
+<DTS:Property DTS:Name="CheckpointUsage">0</DTS:Property>
+<DTS:Property DTS:Name="SuppressConfigurationWarnings">0</DTS:Property>
+<DTS:ConnectionManager>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">RAFATBD02,1440.BDCredito</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName">OLEDB</DTS:Property><DTS:ObjectData><DTS:ConnectionManager>
+<DTS:Property DTS:Name="Retain">0</DTS:Property>
+<DTS:Property DTS:Name="ConnectionString">Data Source=RAFATBD02,1440;Initial Catalog=BDCredito;Provider=SQLNCLI10.1;Integrated Security=SSPI;Application Name=SSIS-Package-{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}RAFATBD02,1440.BDCredito;Auto Translate=False;</DTS:Property></DTS:ConnectionManager></DTS:ObjectData></DTS:ConnectionManager>
+<DTS:Property DTS:Name="LastModifiedProductVersion">10.50.1600.1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">1046</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 01 - CRIAR BASE DE ENTRADA</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{C6E86105-E963-41A6-BFCE-E250C593EC6E}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="--- CRIA A BASE DE ENTRADA DO CLASSLIST&#xA;&#xA;EXEC [DBO].[PRC_CRIAR_BASE_INCLUSAO_CLASSLIST]" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 02 - CRIAR BASE DE EXPORTAÇÃO</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{cba851cb-c5c3-4bdf-9142-41440b45b837}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="exec dbo.SP_CRDT_CLASSLIST_OI_GERAR" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 03 - TRATAR INADIM</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{851b942a-6180-4beb-a3d3-dd2c3e51713a}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="exec dbo.SP_CRDT_CLASSLIST_TRAT_INAD_E_PONTUAIS" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 4 - ELIMINAR DUPLICIDADES</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{e9d754dc-8556-4852-a490-ddb65085adea}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="----------------------------------------------------------------------------------------------------&#xA;--  OI&#xA;--  Gerencia de Operacao e Estrategia de Credito &#xA;--  Classification List&#xA;--  Exclusao de Registros Repetidos CPF e Letra&#xA;--  Criacao: 2018-03-09&#xA;--           2018-08-31   Revisao&#xA;----------------------------------------------------------------------------------------------------&#xA;&#xA;-- Passo 1 - Extrair Registros Repetidas&#xA;-- drop table #repetidos1a &#xA;select NR_PESSOA, CD_LETRA, min(DT_INCLUSAO) DT_INCLUSAO &#xA;into #repetidos1a &#xA;from TB_CRDT_CLASSLIST_OI_EXPORT &#xA;group by NR_PESSOA, CD_LETRA &#xA;having count(*) &gt; 1 &#xA;GO&#xA;&#xA;create index idx_NR_PESSOA on #repetidos1a (NR_PESSOA);&#xA;GO&#xA;&#xA;select count(*) TOTAL_REP_1 from #repetidos1a;&#xA;GO&#xA;&#xA;&#xA;select top 10 *  from #repetidos1a;&#xA;GO&#xA;&#xA;select count(*) TOTAL_ANTES from TB_CRDT_CLASSLIST_OI_EXPORT&#xA;GO&#xA;&#xA;-- Incluir transacoes para garantir a nao perda de dados e mcaso de parada &#xA;begin transaction&#xA; &#xA;-- Excluir registros com o CNPJ &#xA;delete  A  &#xA;from TB_CRDT_CLASSLIST_OI_EXPORT A &#xA;inner join  #repetidos1a         B   on  A.NR_PESSOA = B.NR_PESSOA  and  A.CD_LETRA = B.CD_LETRA;&#xA;&#xA;-- Reinclui-los sem repeticao&#xA;&#xA;USE [BDCredito]&#xA;GO&#xA;&#xA;INSERT INTO [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;           ([NR_PESSOA]&#xA;           ,[CD_LETRA]&#xA;           ,[CD_OPERACAO]&#xA;           ,[DT_INCLUSAO])&#xA;     select [NR_PESSOA]&#xA;           ,[CD_LETRA]&#xA;	   ,'Ajustes Repetidos' as [CD_OPERACAO]&#xA;           ,[DT_INCLUSAO]&#xA;from #repetidos1a&#xA;&#xA;commit transaction &#xA;GO&#xA;&#xA;select count(*) TOTAL_DEPOIS from TB_CRDT_CLASSLIST_OI_EXPORT&#xA;GO&#xA;&#xA;&#xA;insert into dbo.TB_CRDT_CLASSLIST_LOG  values ('CL_UPD_2OI', 'Regs Dupli. Excluidas', null , getdate());&#xA;GO" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 5 - ELIMINAR REPETIÇÕES</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{2cf41778-6f9e-424f-92ed-243e6804e05a}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="----------------------------------------------------------------------------------------------------&#xA;--  OI&#xA;--  Gerencia de Operacao e Estrategia de Credito &#xA;--  Classification List&#xA;--  Inclusao das Estatisicas&#xA;--  Criacao: 2017-08-08&#xA;----------------------------------------------------------------------------------------------------&#xA;&#xA;-- 3 tentativas&#xA;&#xA;-- Passo 1 &#xA;select *&#xA;into #repetidos1&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT e&#xA;where NR_PESSOA in (&#xA;select NR_PESSOA&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT&#xA;group by NR_PESSOA&#xA;having count(*) &gt; 1 );&#xA;GO&#xA;&#xA;create index idx_NR_PESSOA on #repetidos1 (NR_PESSOA);&#xA;GO&#xA;&#xA;select count(*) TOTAL_REP_1 from #repetidos1;&#xA;GO&#xA;   &#xA;delete from  TB_CRDT_CLASSLIST_OI_EXPORT&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT A &#xA;inner join ( select NR_PESSOA, min( DT_INCLUSAO ) as data &#xA;             from #repetidos1 group by NR_PESSOA &#xA;            ) B &#xA;        on A.NR_PESSOA = B.NR_PESSOA and  A.DT_INCLUSAO = B.data;&#xA;GO&#xA;&#xA;&#xA;--&#xA;--  rotina para excluir repetidos - passo 2&#xA;--&#xA;&#xA;-- drop table #repetidos2;&#xA;-- GO&#xA;&#xA;select *&#xA;into #repetidos2&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT e&#xA;where NR_PESSOA in (&#xA;select NR_PESSOA&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT&#xA;group by NR_PESSOA&#xA;having count(*) &gt; 1 );&#xA;GO&#xA;&#xA;create index idx_NR_PESSOA on #repetidos2 (NR_PESSOA);&#xA;GO&#xA;&#xA;select count(*) TOTAL_REP_2 from #repetidos2;&#xA;GO&#xA;&#xA;delete from  TB_CRDT_CLASSLIST_OI_EXPORT&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT A &#xA;inner join ( select NR_PESSOA, min( DT_INCLUSAO ) as data &#xA;             from #repetidos2 group by NR_PESSOA &#xA;            ) B &#xA;        on A.NR_PESSOA = B.NR_PESSOA and  A.DT_INCLUSAO = B.data&#xA;GO&#xA;&#xA;&#xA;&#xA;--&#xA;--  rotina para excluir repetidos - passo 3&#xA;--&#xA;&#xA;-- drop table #repetidos3;&#xA;-- GO&#xA;&#xA;select *&#xA;into #repetidos3&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT e&#xA;where NR_PESSOA in (&#xA;select NR_PESSOA&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT&#xA;group by NR_PESSOA&#xA;having count(*) &gt; 1 );&#xA;GO&#xA;&#xA;create index idx_NR_PESSOA on #repetidos3 (NR_PESSOA);&#xA;GO&#xA;&#xA;select count(*) TOTAL_REP_3 from #repetidos3;&#xA;GO&#xA;&#xA;delete from  TB_CRDT_CLASSLIST_OI_EXPORT&#xA;from TB_CRDT_CLASSLIST_OI_EXPORT A &#xA;inner join ( select NR_PESSOA, min( DT_INCLUSAO ) as data &#xA;             from #repetidos3 group by NR_PESSOA &#xA;            ) B &#xA;        on A.NR_PESSOA = B.NR_PESSOA and  A.DT_INCLUSAO = B.data;&#xA;GO&#xA;&#xA;&#xA;insert into dbo.TB_CRDT_CLASSLIST_LOG  values ('CL_UPD_2OI', 'Duplicidades Excluidas', null , getdate());&#xA;GO" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 6 - ETAPA MANUAL QUARTA -FEIRA</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{d99ef747-76db-44d6-a2c2-28e415642b3a}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="&#xA;----- DELETA M POIS O PROCESSO FOI DESCONTINUADO EM 06/10/2021&#xA;&#xA;DELETE&#xA;  FROM [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;where [CD_LETRA] = 'M'&#xA;&#xA;&#xA;&#xA;------ inserções pontuais&#xA;&#xA;INSERT INTO [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;           ([NR_PESSOA]&#xA;           ,[CD_LETRA]&#xA;		   ,CD_OPERACAO&#xA;           ,[DT_INCLUSAO])&#xA;select a.NR_PESSOA, a.CD_LETRA,'ENTRADA_MANUAL' as CD_OPERACAO , convert(datetime,a.data_incl) as data_incl&#xA;from (select * from [dbo].[TB_CRDT_CLASSLIST_ENTRADA_MANUAL] where data_incl is not null)   a&#xA;left join&#xA;[dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] b&#xA;on a.[NR_PESSOA]=b.[NR_PESSOA]&#xA;where b.[NR_PESSOA] is null&#xA;GO&#xA;&#xA;&#xA;&#xA; &#xA;------- Virando para W lista 4X 4G --- novo 03/03/2021&#xA;------- retirada lista 4X 4G mantido apenas a migração pre aprovado de dbm&#xA;/*&#xA;update a&#xA;set a.cd_letra ='W' ,&#xA;a.CD_OPERACAO =b.CD_OPERACAO ,&#xA;a.DT_INCLUSAO=getdate()&#xA;from (select * from [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]) a&#xA;&#xA;inner join&#xA;&#xA;(SELECT [NR_PESSOA]&#xA;   ,CD_OPERACAO&#xA;  FROM [dbo].[TB_CRDT_CLASSSLIST_INCL_PONTUAL]&#xA;where cd_letra='W' and [NR_PESSOA]&lt;&gt;'00000000000000'&#xA;) b&#xA;on a.[NR_PESSOA] = b.[NR_PESSOA]&#xA;GO&#xA;*/&#xA;&#xA;update a&#xA;set cd_letra ='M' ,&#xA;a.CD_OPERACAO =b.CD_OPERACAO ,&#xA;DT_INCLUSAO= getdate()&#xA;from (select * from [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]) a&#xA;&#xA;inner join&#xA;&#xA;(SELECT [NR_PESSOA]&#xA;   ,CD_OPERACAO&#xA;  FROM [dbo].[TB_CRDT_CLASSSLIST_INCL_PONTUAL]&#xA;where cd_letra='M' and [NR_PESSOA]&lt;&gt;'00000000000000'&#xA;) b&#xA;&#xA;on a.[NR_PESSOA] = b.[NR_PESSOA]&#xA;&#xA;GO&#xA;&#xA;&#xA;&#xA;-------------- Lista Manual&#xA;update a&#xA;set &#xA;a.[CD_LETRA]=b.[CD_LETRA],&#xA;a.CD_OPERACAO = 'ENTRADA_MANUAL'&#xA;from [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] a&#xA;inner join&#xA;[dbo].[TB_CRDT_CLASSLIST_ENTRADA_MANUAL] b&#xA;on right('00000000000000'+a.[NR_PESSOA],14)=b.[NR_PESSOA]&#xA;&#xA;GO&#xA;&#xA;&#xA;&#xA;------duplicidade&#xA;&#xA;&#xA;SELECT *&#xA;  INTO #TEMP_DUP_NRPESSOA&#xA;  FROM DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA; WHERE LEN(NR_PESSOA) = 14&#xA;   AND NR_PESSOA IN (SELECT right('00000000000000'+NR_PESSOA,14)&#xA;                       FROM DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA;                      WHERE LEN(NR_PESSOA) = 11);&#xA;GO&#xA;&#xA;INSERT INTO #TEMP_DUP_NRPESSOA&#xA;SELECT *&#xA;  FROM DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA; WHERE LEN(NR_PESSOA) = 11&#xA;   AND right('00000000000000'+NR_PESSOA,14) IN (SELECT NR_PESSOA&#xA;                             FROM DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA;                            WHERE LEN(NR_PESSOA) = 14);&#xA;&#xA;GO&#xA;&#xA;--REMOCAO CPF EM DUPLICIDADES, INCLUSAO 11 POSICOES, LISTA DBM&#xA;DELETE&#xA;--SELECT COUNT(*)&#xA;  FROM DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA; WHERE LEN(NR_PESSOA) = 14&#xA;   AND CD_LETRA = 'M'&#xA;   AND NR_PESSOA IN (SELECT right('00000000000000'+NR_PESSOA,14)&#xA;                       FROM #TEMP_DUP_NRPESSOA&#xA;                      WHERE LEN(NR_PESSOA) = 11&#xA;                        AND CD_LETRA = 'M');&#xA;&#xA;GO&#xA;&#xA;--REMOCAO CPF EM DUPLICIDADES, INCLUSAO 11 POSICOES, LISTA DBM&#xA;DELETE&#xA;--SELECT COUNT(*)&#xA;  FROM DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA; WHERE LEN(NR_PESSOA) = 11&#xA;   AND right('00000000000000'+NR_PESSOA,14) IN (SELECT NR_PESSOA&#xA;                             FROM #TEMP_DUP_NRPESSOA&#xA;                            WHERE LEN(NR_PESSOA) = 14&#xA;                              AND CD_LETRA &lt;&gt; 'M');&#xA;GO&#xA;&#xA;&#xA;&#xA;&#xA;" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ETAPA 7 - ETAPA MANUAL QUARTA -FEIRA  - parte 2</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{51718412-299c-407d-b54c-8ca32292f674}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="/*&#xA;ATENÇÃO ESSA ETAPA DEVE SER EXECUTADA NA QUARTA E É A ÚLTIMA ETAPA A SER EXECUTADA ANTES DO  PROCESSO 5 LOG&#xA;*/&#xA;&#xA;&#xA;&#xA;begin tran&#xA;&#xA;------ fecha porta de fraude &#xA;&#xA;	update [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	set [CD_LETRA] ='H' &#xA;	where [NR_PESSOA] ='00099999999999'&#xA;	------ fecha porta de fraude &#xA;&#xA;	update [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	set [CD_LETRA] ='H' &#xA;	where [NR_PESSOA] ='00000000000000'&#xA;commit tran;&#xA;&#xA;----------- update das novas letras do classlist&#xA;------------ajusta homonimos e mais de um recebimento de auxilio&#xA;&#xA;begin tran&#xA;	select NR_PESSOA &#xA;	into #TMP_CLASLIT_AUX_REPLICADAS&#xA;	from DBO.TB_CRDT_CLASSLIST_OI_EXPORT&#xA;	group by NR_PESSOA&#xA;having count(*)&gt;1&#xA;commit tran;&#xA;&#xA;begin tran&#xA;	CREATE NONCLUSTERED INDEX [idx1] ON #TMP_CLASLIT_AUX_REPLICADAS&#xA;	(NR_PESSOA ASC)&#xA;	WITH &#xA;(PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]&#xA;commit tran;&#xA;&#xA;begin tran&#xA;	delete a from TB_CRDT_CLASSLIST_OI_EXPORT a&#xA;	inner join&#xA;	(select * from #TMP_CLASLIT_AUX_REPLICADAS ) b&#xA;	on a.NR_PESSOA = b.NR_PESSOA&#xA;	where a.CD_LETRA ='2'&#xA;commit tran;&#xA;&#xA;--------- deleta replicadas com M&#xA;&#xA;begin tran&#xA;	SELECT [NR_PESSOA]&#xA;	into #TMP_CLASLIT_AUX_REPLICADASM&#xA;	  FROM [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	group by [NR_PESSOA]&#xA;	having count(*)&gt;1 &#xA;commit tran;&#xA;&#xA;begin tran&#xA;CREATE NONCLUSTERED INDEX [idx1] ON #TMP_CLASLIT_AUX_REPLICADASM&#xA;(NR_PESSOA ASC)&#xA;WITH &#xA;(PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]&#xA;GO&#xA;commit tran&#xA;&#xA;begin tran&#xA;delete a from TB_CRDT_CLASSLIST_OI_EXPORT a&#xA;inner join&#xA;(select * from #TMP_CLASLIT_AUX_REPLICADASM ) b&#xA;on a.NR_PESSOA = b.NR_PESSOA&#xA;where a.CD_LETRA ='M'&#xA;GO&#xA;commit tran&#xA;-------------- Lista Manual &#xA;begin tran&#xA;update a&#xA;set &#xA;a.[CD_LETRA]=b.[CD_LETRA]&#xA;from [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] a&#xA;inner join&#xA;(SELECT [NR_PESSOA]&#xA;      ,[CD_LETRA]&#xA;      ,[DATA_INCL]&#xA;      ,[DATA_VALIDADE]&#xA;      ,[renovacao]&#xA;      ,[descricao]&#xA;  FROM (select * from [dbo].[TB_CRDT_CLASSLIST_ENTRADA_MANUAL]) a) b&#xA;on right('00000000000000'+a.[NR_PESSOA],14)=b.[NR_PESSOA]&#xA;GO&#xA;commit tran&#xA;&#xA;begin tran&#xA;update a&#xA;set &#xA;a.[CD_LETRA]=b.[CD_LETRA]&#xA;from [dbo].[TB_CRDT_CLASSLIST_BRT_EXPORT] a&#xA;inner join&#xA;(SELECT [NR_PESSOA]&#xA;      ,[CD_LETRA]&#xA;      ,[DATA_INCL]&#xA;      ,[DATA_VALIDADE]&#xA;      ,[renovacao]&#xA;      ,[descricao]&#xA;  FROM (select * from [dbo].[TB_CRDT_CLASSLIST_ENTRADA_MANUAL]) a)b&#xA;on right('00000000000000'+a.[NR_PESSOA],14)=b.[NR_PESSOA]&#xA;commit tran;&#xA;&#xA;------------ Nova rotina marca como D lista de clientes que não entregam aparelho&#xA;&#xA;begin tran&#xA;	update [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	SET [CD_LETRA] = 'D',&#xA;	[CD_OPERACAO] = 'LOGISTICA_INAD'&#xA;&#xA;	FROM [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] A&#xA; &#xA;	 LEFT JOIN&#xA;&#xA;	[dbo].[TB_CRDT_CLASSLIST_MAILING_D_EQP_LOGISTICA] B&#xA;&#xA;	ON A.NR_PESSOA = B.CPF&#xA; WHERE B.CPF IS NOT NULL AND CD_LETRA NOT IN ('G','H')&#xA;commit tran;&#xA;&#xA;----- INSERE COMO D OS QUE NÃO EXISTEM &#xA;begin tran&#xA;	INSERT INTO [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;			   ([NR_PESSOA]&#xA;			   ,[CD_LETRA]&#xA;			   ,[CD_OPERACAO]&#xA;			   ,[DT_INCLUSAO])&#xA;	select distinct CPF as [NR_PESSOA],&#xA;	'D' as [CD_LETRA],&#xA;	'LOGISTICA_INAD' as [CD_OPERACAO], &#xA;	getdate() as [DT_INCLUSAO]&#xA;	FROM  [dbo].[TB_CRDT_CLASSLIST_MAILING_D_EQP_LOGISTICA] A &#xA;	LEFT JOIN&#xA;	 [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] B&#xA;	ON B.NR_PESSOA = A.CPF&#xA;	WHERE B.NR_PESSOA IS NULL &#xA;commit tran;&#xA;---------- Insere novos casos P&#xA;&#xA;&#xA;INSERT INTO [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	(&#xA;		 [NR_PESSOA]&#xA;		,[CD_LETRA]&#xA;		,[CD_OPERACAO]&#xA;		,[DT_INCLUSAO]&#xA;	)&#xA;		SELECT CPFCNPJ as [NR_PESSOA],&#xA;		'P' as [CD_LETRA],&#xA;		'FL_QUOD' as [CD_OPERACAO], &#xA;		getdate() as [DT_INCLUSAO]&#xA;		  FROM (SELECT CPFCNPJ FROM [dbo].TB_HOOK_BUREAU&#xA;		  where SCORE_CUSTOMIZADO in ('0202','0208')) A&#xA;		LEFT JOIN&#xA;		 [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] B&#xA;		ON B.NR_PESSOA = A.CPFCNPJ&#xA;	 WHERE B.NR_PESSOA IS NULL ;&#xA;--202 – Flag Supressão;&#xA;--206 – Flag Menor de Idade;&#xA;--207 – Flag Óbito;&#xA;--208 – Flag PEP/VIP;&#xA;--222 – Flag Sem Informação.&#xA;&#xA;&#xA;----- ATUALIZA O MAILING DE RECOMPRA - MAILING F : ALTERAÇÃO FEITA EM 16/05/2023 COM PREVISÃO DE ENTRAR EM PRODUÇÃO EM 17/05/2023&#xA;-- remarca os clientes que já estiverem em outra letra&#xA;begin tran&#xA;update A&#xA;	SET [CD_LETRA] = 'F',&#xA;	[CD_OPERACAO] = 'RECOMPRA'&#xA;&#xA;	FROM [DBO].[TB_CRDT_CLASSLIST_OI_EXPORT] A&#xA; &#xA;	 LEFT JOIN&#xA;	(&#xA;		select * from [dbo].[PLANTA_RET_FIBRA_LEGADO_MARCACAO_MAILING_PF]&#xA;		where tb_cliente = 'PF'&#xA;	)b &#xA;	ON A.NR_PESSOA = B.NUMERO_DOCUMENTO&#xA;	 WHERE B.NUMERO_DOCUMENTO IS NOT NULL AND CD_LETRA NOT IN ('O','G','D','H')&#xA;&#xA;commit tran;&#xA;----- INSERE COMO F OS QUE NÃO EXISTEM &#xA;&#xA;INSERT INTO [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;           ([NR_PESSOA]&#xA;           ,[CD_LETRA]&#xA;           ,[CD_OPERACAO]&#xA;           ,[DT_INCLUSAO])&#xA;select a.* from &#xA;(&#xA;	select distinct NUMERO_DOCUMENTO as [NR_PESSOA],&#xA;	'F' as [CD_LETRA],&#xA;	'RECOMPRA' as [CD_OPERACAO], &#xA;	getdate() as [DT_INCLUSAO]&#xA;	FROM  [dbo].[PLANTA_RET_FIBRA_LEGADO_MARCACAO_MAILING_PF] &#xA;	where tb_cliente = 'PF'&#xA;) A &#xA;LEFT JOIN&#xA; [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] B&#xA;ON B.NR_PESSOA = A.NR_PESSOA&#xA; WHERE B.NR_PESSOA IS NULL ;&#xA;&#xA; ----- INCLUI OS CLIENTES CPF QUE NÃO ESTÃO CLASSIFICADOS&#xA;&#xA;INSERT INTO [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;           ([NR_PESSOA]&#xA;           ,[CD_LETRA]&#xA;           ,[CD_OPERACAO]&#xA;           ,[DT_INCLUSAO])&#xA;select a.* from &#xA;(&#xA;	select distinct NUMERO_DOCUMENTO as [NR_PESSOA],&#xA;	'F' as [CD_LETRA],&#xA;	'RECOMPRA' as [CD_OPERACAO], &#xA;	getdate() as [DT_INCLUSAO]&#xA;	FROM  [dbo].[PLANTA_RET_FIBRA_LEGADO_MARCACAO_MAILING_PF] &#xA;	where tb_cliente = 'PF'&#xA;) A &#xA;LEFT JOIN&#xA; [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] B&#xA;ON B.NR_PESSOA = A.NR_PESSOA&#xA; WHERE B.NR_PESSOA IS NULL &#xA;&#xA;&#xA;--------&#xA;&#xA;&#xA;/* Delete Casos específicos */&#xA;begin tran&#xA;	delete FROM [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	where  ( isnumeric([NR_PESSOA])  &lt;&gt; 1 or NR_PESSOA is null )&#xA;commit tran;&#xA;&#xA;insert into dbo.TB_CRDT_CLASSLIST_INCLUSAO_RESUMO  &#xA;	select CD_LETRA Letra, CD_OPERACAO Operacao, COUNT(*) Total , min(DT_INCLUSAO) Inclusao&#xA;   &#xA;	from dbo.TB_CRDT_CLASSLIST_INCLUSAO&#xA;		  group by CD_LETRA, CD_OPERACAO&#xA;		  order by 1;&#xA;&#xA;INSERT INTO [dbo].[TB_CRDT_CLASSLIST_INCLUSAO_RESUMO]&#xA;           ([Letra]&#xA;           ,[Operacao]&#xA;           ,[Total]&#xA;           ,[Inclusao])&#xA;	SELECT [CD_LETRA]&#xA;      ,case when [CD_LETRA] = 'M' then 'MAILING PF'&#xA;	        when [CD_LETRA] = 'V' then 'MIGRACAO COBRE' end as Operacao&#xA;      ,count(*) as Total&#xA;	  ,getdate() as Inclusao  &#xA;	FROM [dbo].[TB_CRDT_CLASSLIST_ENTRADA_MANUAL]&#xA;	group by [CD_LETRA];&#xA;&#xA;&#xA;	BEGIN TRAN&#xA;&#xA;	INSERT INTO [dbo].[TB_CRDT_CLASSLIST_INCLUSAO_RESUMO]&#xA;			   ([Letra]&#xA;			   ,[Operacao]&#xA;			   ,[Total]&#xA;			   ,[Inclusao])&#xA;	SELECT 'D' as [CD_LETRA]&#xA;		  ,'ENTREGA DE EQUIPAMENTO PENDENTE'  as Operacao&#xA;		  ,count(*) as Total&#xA;		  ,getdate() as Inclusao  &#xA;	  FROM [dbo].[TB_CRDT_CLASSLIST_MAILING_D_EQP_LOGISTICA]&#xA;commit tran;&#xA;&#xA;&#xA;---------------- conferir se existem replicadas&#xA;begin tran&#xA;	SELECT right('00000000000000'+NR_PESSOA,14)&#xA;	,COUNT(*) AS QTDE&#xA;	 FROM [dbo].[TB_CRDT_CLASSLIST_OI_EXPORT] B&#xA;	 GROUP BY right('00000000000000'+NR_PESSOA,14)&#xA;	 having  COUNT(*)&gt; 1&#xA;commit tran;&#xA;&#xA;begin tran&#xA;	DELETE FROM [TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	WHERE CD_LETRA = 'M'&#xA;commit tran;&#xA;-- apagar o mailing D da ligistica reversa&#xA;begin tran&#xA;	DELETE FROM [TB_CRDT_CLASSLIST_OI_EXPORT]&#xA;	WHERE CD_LETRA = 'D'&#xA;commit tran;&#xA;&#xA;------ FIM" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">ATUALIZAR DEBITO NIO</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{e2701003-5267-4e18-86c2-4c5c1c615911}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="update a&#xA;&#xA;set a.cd_letra = 'D',&#xA;a.cd_operacao = 'CLI_DEBITO',&#xA;A.DT_INCLUSAO = GETDATE()&#xA;&#xA;FROM  TB_CRDT_CLASSLIST_OI_EXPORT a &#xA;INNER JOIN &#xA;(&#xA;&#xA;	select DISTINCT NR_PESSOA from TB_CRDT_CLASSLIST_OI_EXPORT a &#xA;	inner join [TB_CRDT_BASE_INADIM_NIO] b on a.NR_PESSOA = b.numero_documento&#xA;	where CD_OPERACAO &lt;&gt; 'MAILING_PJ'&#xA;)  B ON A.NR_PESSOA = B.NR_PESSOA" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:Executable DTS:ExecutableType="Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" DTS:ThreadHint="0">
+<DTS:Property DTS:Name="ExecutionLocation">0</DTS:Property>
+<DTS:Property DTS:Name="ExecutionAddress"></DTS:Property>
+<DTS:Property DTS:Name="TaskContact">Execute SQL Task; Microsoft Corporation; Microsoft SQL Server 2008 R2; © 2007 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1</DTS:Property>
+<DTS:Property DTS:Name="ForceExecValue">0</DTS:Property>
+<DTS:Property DTS:Name="ExecValue" DTS:DataType="3">0</DTS:Property>
+<DTS:Property DTS:Name="ForceExecutionResult">-1</DTS:Property>
+<DTS:Property DTS:Name="Disabled">0</DTS:Property>
+<DTS:Property DTS:Name="FailPackageOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="FailParentOnFailure">0</DTS:Property>
+<DTS:Property DTS:Name="MaxErrorCount">1</DTS:Property>
+<DTS:Property DTS:Name="ISOLevel">1048576</DTS:Property>
+<DTS:Property DTS:Name="LocaleID">-1</DTS:Property>
+<DTS:Property DTS:Name="TransactionOption">1</DTS:Property>
+<DTS:Property DTS:Name="DelayValidation">0</DTS:Property>
+<DTS:LoggingOptions>
+<DTS:Property DTS:Name="LoggingMode">0</DTS:Property>
+<DTS:Property DTS:Name="FilterKind">1</DTS:Property>
+<DTS:Property DTS:Name="EventFilter" DTS:DataType="8"></DTS:Property></DTS:LoggingOptions>
+<DTS:Property DTS:Name="ObjectName">INCLUIR CLIENTES COM DEBITO NIO</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{6aabd7be-74ad-4fa5-bd5e-c0dfacfe52b0}</DTS:Property>
+<DTS:Property DTS:Name="Description">Tarefa Executar SQL</DTS:Property>
+<DTS:Property DTS:Name="CreationName">Microsoft.SqlServer.Dts.Tasks.ExecuteSQLTask.ExecuteSQLTask, Microsoft.SqlServer.SQLTask, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property><DTS:ObjectData><SQLTask:SqlTaskData SQLTask:Connection="{C3DA5C2B-5144-4AA8-AC7A-B23B64CB4934}" SQLTask:TimeOut="0" SQLTask:IsStoredProc="False" SQLTask:BypassPrepare="True" SQLTask:SqlStmtSourceType="DirectInput" SQLTask:SqlStatementSource="INSERT INTO TB_CRDT_CLASSLIST_OI_EXPORT &#xA;(&#xA;	NR_PESSOA,&#xA;	CD_LETRA,&#xA;	CD_OPERACAO,&#xA;	DT_INCLUSAO&#xA;)&#xA;SELECT NUMERO_DOCUMENTO,&#xA;'D' AS CD_LETRA,&#xA;'CLI_DEBITO' AS CD_OPERACAO,&#xA;GETDATE() AS DT_INCLUSAO&#xA;&#xA;FROM&#xA;(&#xA;	SELECT * FROM &#xA;	(&#xA;		SELECT DISTINCT NUMERO_DOCUMENTO,&#xA;		B.DT_INCLUSAO AS DT_CONF&#xA;		FROM  [TB_CRDT_BASE_INADIM_NIO]  A &#xA;		LEFT JOIN TB_CRDT_CLASSLIST_OI_EXPORT B ON A.NUMERO_DOCUMENTO = B.NR_PESSOA&#xA;	) A WHERE DT_CONF IS NULL&#xA;) B" SQLTask:CodePage="1252" SQLTask:ResultType="ResultSetType_None" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask"/></DTS:ObjectData></DTS:Executable>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{C6E86105-E963-41A6-BFCE-E250C593EC6E}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{cba851cb-c5c3-4bdf-9142-41440b45b837}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{4EDDC1E4-7E1D-4C20-80DE-FB4593E4B2A6}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{cba851cb-c5c3-4bdf-9142-41440b45b837}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{851b942a-6180-4beb-a3d3-dd2c3e51713a}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 1</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{4A2FF4BF-159D-4A56-B315-0C5EC4B31BDB}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{851b942a-6180-4beb-a3d3-dd2c3e51713a}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{e9d754dc-8556-4852-a490-ddb65085adea}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 2</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{7DB0C902-CE7F-436A-B80E-602F9A78287D}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{e9d754dc-8556-4852-a490-ddb65085adea}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{2cf41778-6f9e-424f-92ed-243e6804e05a}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 3</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{9DB08BE8-FAA9-4631-A93B-B10E06540167}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{2cf41778-6f9e-424f-92ed-243e6804e05a}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{d99ef747-76db-44d6-a2c2-28e415642b3a}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 4</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{3F0F65FA-CFD6-43A1-955F-3A8F8EE77D22}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{d99ef747-76db-44d6-a2c2-28e415642b3a}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{51718412-299c-407d-b54c-8ca32292f674}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 5</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{970EF6CE-75E8-4457-AC06-6317738D12E4}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{51718412-299c-407d-b54c-8ca32292f674}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{e2701003-5267-4e18-86c2-4c5c1c615911}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 6</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{54A1A479-2556-43BD-8D1E-55960B19BD67}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="Value">0</DTS:Property>
+<DTS:Property DTS:Name="EvalOp">2</DTS:Property>
+<DTS:Property DTS:Name="LogicalAnd">-1</DTS:Property>
+<DTS:Property DTS:Name="Expression"></DTS:Property><DTS:Executable IDREF="{e2701003-5267-4e18-86c2-4c5c1c615911}" DTS:IsFrom="-1"/><DTS:Executable IDREF="{6aabd7be-74ad-4fa5-bd5e-c0dfacfe52b0}" DTS:IsFrom="0"/>
+<DTS:Property DTS:Name="ObjectName">Restrição 7</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{012FFDA3-345B-44F9-A503-08B14F1DC02E}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PrecedenceConstraint>
+<DTS:Property DTS:Name="ObjectName">Package</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{FDCEE93A-BA27-4EE0-B93F-9A9730839D51}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName">SSIS.Package.2</DTS:Property>
+<DTS:Property DTS:Name="DisableEventHandlers">0</DTS:Property>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{012FFDA3-345B-44F9-A503-08B14F1DC02E}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{60FA478F-999D-44E3-984B-34E8CF3294A1}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{3F0F65FA-CFD6-43A1-955F-3A8F8EE77D22}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{1CD94A58-00A6-40BC-87F8-A47DEACDC7A6}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{4A2FF4BF-159D-4A56-B315-0C5EC4B31BDB}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{F56E3C0B-A401-4CFF-8259-F47EEBD7D902}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{4EDDC1E4-7E1D-4C20-80DE-FB4593E4B2A6}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{9239DC79-58DC-456D-869C-895ED32E728E}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{54A1A479-2556-43BD-8D1E-55960B19BD67}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{85783AA2-9894-4C73-9E2E-F7388A56BC61}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{7DB0C902-CE7F-436A-B80E-602F9A78287D}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{C71FCC51-619A-45B3-A2C6-342625D7C695}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{970EF6CE-75E8-4457-AC06-6317738D12E4}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{55E41AED-1009-46D7-8BB2-042D5E94C4A6}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;PrecedenceConstraint xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:EvalOp&gt;Constraint&lt;/dwd:EvalOp&gt;&lt;/PrecedenceConstraint&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{9DB08BE8-FAA9-4631-A93B-B10E06540167}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{80929FFF-4DAD-4350-957E-C027FC4C4F89}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;Package xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:DtsControlFlowDiagram&gt;&lt;dwd:BoundingTop&gt;-8090&lt;/dwd:BoundingTop&gt;&lt;dwd:Layout&gt;&lt;dds&gt;
+  &lt;diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="Microsoft.DataWarehouse.Layout.GraphLayout100" defaultlineroute="Microsoft.DataWarehouse.Layout.GraphLayout100" version="7" nextobject="34" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="0" scrolltop="-9090" gridx="150" gridy="150" marginx="1000" marginy="1000" zoom="100" x="27728" y="12594" backcolor="15334399" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="1" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}"&gt;
+    &lt;font&gt;
+      &lt;ddsxmlobjectstreamwrapper binary="01010000900180380100065461686f6d61" /&gt;
+    &lt;/font&gt;
+    &lt;mouseicon&gt;
+      &lt;ddsxmlobjectstreamwrapper binary="6c74000000000000" /&gt;
+    &lt;/mouseicon&gt;
+  &lt;/diagram&gt;
+  &lt;layoutmanager&gt;
+    &lt;ddsxmlobj /&gt;
+  &lt;/layoutmanager&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="0" top="-7920" logicalid="14" controlid="1" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{C6E86105-E963-41A6-BFCE-E250C593EC6E}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="79" top="-4721" logicalid="15" controlid="2" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{cba851cb-c5c3-4bdf-9142-41440b45b837}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="1400" top="-7155" logicalid="16" controlid="3" masterid="0" hint1="0" hint2="0" width="878" height="2934" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{4EDDC1E4-7E1D-4C20-80DE-FB4593E4B2A6}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="1" destid="2" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="1799" y="-6756" /&gt;
+      &lt;point x="1799" y="-5738" /&gt;
+      &lt;point x="1878" y="-5738" /&gt;
+      &lt;point x="1878" y="-4721" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="106" top="-1549" logicalid="17" controlid="4" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{851b942a-6180-4beb-a3d3-dd2c3e51713a}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="1479" top="-3956" logicalid="18" controlid="5" masterid="0" hint1="0" hint2="0" width="826" height="2907" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{4A2FF4BF-159D-4A56-B315-0C5EC4B31BDB}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="2" destid="4" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="1878" y="-3557" /&gt;
+      &lt;point x="1878" y="-2553" /&gt;
+      &lt;point x="1905" y="-2553" /&gt;
+      &lt;point x="1905" y="-1549" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="5503" top="-1499" logicalid="19" controlid="6" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{e9d754dc-8556-4852-a490-ddb65085adea}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="3305" top="-1366" logicalid="20" controlid="7" masterid="0" hint1="0" hint2="0" width="2498" height="849" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{7DB0C902-CE7F-436A-B80E-602F9A78287D}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="4" destid="6" sourceattachpoint="15" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="3704" y="-967" /&gt;
+      &lt;point x="4603" y="-967" /&gt;
+      &lt;point x="4603" y="-917" /&gt;
+      &lt;point x="5503" y="-917" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="5662" top="-4730" logicalid="21" controlid="8" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{2cf41778-6f9e-424f-92ed-243e6804e05a}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="6903" top="-4065" logicalid="22" controlid="9" masterid="0" hint1="0" hint2="0" width="958" height="2966" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{9DB08BE8-FAA9-4631-A93B-B10E06540167}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="6" destid="8" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="7302" y="-1499" /&gt;
+      &lt;point x="7302" y="-2532" /&gt;
+      &lt;point x="7461" y="-2532" /&gt;
+      &lt;point x="7461" y="-3566" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="5265" top="-8011" logicalid="23" controlid="10" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{d99ef747-76db-44d6-a2c2-28e415642b3a}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="6665" top="-7346" logicalid="24" controlid="11" masterid="0" hint1="0" hint2="0" width="1196" height="3016" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{3F0F65FA-CFD6-43A1-955F-3A8F8EE77D22}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="8" destid="10" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="7461" y="-4730" /&gt;
+      &lt;point x="7461" y="-5788" /&gt;
+      &lt;point x="7064" y="-5788" /&gt;
+      &lt;point x="7064" y="-6847" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="10372" top="-8090" logicalid="25" controlid="12" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{51718412-299c-407d-b54c-8ca32292f674}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="8464" top="-7907" logicalid="26" controlid="13" masterid="0" hint1="0" hint2="0" width="2208" height="878" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{970EF6CE-75E8-4457-AC06-6317738D12E4}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="10" destid="12" sourceattachpoint="15" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="8863" y="-7429" /&gt;
+      &lt;point x="9617" y="-7429" /&gt;
+      &lt;point x="9617" y="-7508" /&gt;
+      &lt;point x="10372" y="-7508" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="10504" top="-5682" logicalid="30" controlid="17" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{e2701003-5267-4e18-86c2-4c5c1c615911}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="11772" top="-7325" logicalid="31" controlid="18" masterid="0" hint1="0" hint2="0" width="931" height="2143" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{54A1A479-2556-43BD-8D1E-55960B19BD67}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="12" destid="17" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="12171" y="-6926" /&gt;
+      &lt;point x="12171" y="-6304" /&gt;
+      &lt;point x="12303" y="-6304" /&gt;
+      &lt;point x="12303" y="-5682" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="10874" top="-2693" logicalid="32" controlid="19" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{6aabd7be-74ad-4fa5-bd5e-c0dfacfe52b0}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="11904" top="-4917" logicalid="33" controlid="20" masterid="0" hint1="0" hint2="0" width="1169" height="2724" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{012FFDA3-345B-44F9-A503-08B14F1DC02E}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="17" destid="19" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="12303" y="-4518" /&gt;
+      &lt;point x="12303" y="-3605" /&gt;
+      &lt;point x="12673" y="-3605" /&gt;
+      &lt;point x="12673" y="-2693" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+&lt;/dds&gt;&lt;/dwd:Layout&gt;&lt;dwd:PersistedViewPortTop&gt;-9090&lt;/dwd:PersistedViewPortTop&gt;&lt;/dwd:DtsControlFlowDiagram&gt;&lt;/Package&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">{FDCEE93A-BA27-4EE0-B93F-9A9730839D51}</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{00D9AFF1-94BA-4334-9DBB-76E039AA6408}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable>
+<DTS:PackageVariable>
+<DTS:Property DTS:Name="PackageVariableValue" DTS:DataType="8">&lt;Package xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0"&gt;&lt;dwd:DtsControlFlowDiagram&gt;&lt;dwd:BoundingTop&gt;-8090&lt;/dwd:BoundingTop&gt;&lt;dwd:Layout&gt;&lt;dds&gt;
+  &lt;diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="Microsoft.DataWarehouse.Layout.GraphLayout100" defaultlineroute="Microsoft.DataWarehouse.Layout.GraphLayout100" version="7" nextobject="34" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="0" scrolltop="-9090" gridx="150" gridy="150" marginx="1000" marginy="1000" zoom="100" x="27728" y="12594" backcolor="15334399" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="1" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}"&gt;
+    &lt;font&gt;
+      &lt;ddsxmlobjectstreamwrapper binary="01010000900180380100065461686f6d61" /&gt;
+    &lt;/font&gt;
+    &lt;mouseicon&gt;
+      &lt;ddsxmlobjectstreamwrapper binary="6c74000000000000" /&gt;
+    &lt;/mouseicon&gt;
+  &lt;/diagram&gt;
+  &lt;layoutmanager&gt;
+    &lt;ddsxmlobj /&gt;
+  &lt;/layoutmanager&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="0" top="-7920" logicalid="14" controlid="1" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{C6E86105-E963-41A6-BFCE-E250C593EC6E}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="79" top="-4721" logicalid="15" controlid="2" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{cba851cb-c5c3-4bdf-9142-41440b45b837}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="1400" top="-7155" logicalid="16" controlid="3" masterid="0" hint1="0" hint2="0" width="878" height="2934" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{4EDDC1E4-7E1D-4C20-80DE-FB4593E4B2A6}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="1" destid="2" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="1799" y="-6756" /&gt;
+      &lt;point x="1799" y="-5738" /&gt;
+      &lt;point x="1878" y="-5738" /&gt;
+      &lt;point x="1878" y="-4721" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="106" top="-1549" logicalid="17" controlid="4" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{851b942a-6180-4beb-a3d3-dd2c3e51713a}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="1479" top="-3956" logicalid="18" controlid="5" masterid="0" hint1="0" hint2="0" width="826" height="2907" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{4A2FF4BF-159D-4A56-B315-0C5EC4B31BDB}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="2" destid="4" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="1878" y="-3557" /&gt;
+      &lt;point x="1878" y="-2553" /&gt;
+      &lt;point x="1905" y="-2553" /&gt;
+      &lt;point x="1905" y="-1549" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="5503" top="-1499" logicalid="19" controlid="6" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{e9d754dc-8556-4852-a490-ddb65085adea}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="3305" top="-1366" logicalid="20" controlid="7" masterid="0" hint1="0" hint2="0" width="2498" height="849" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{7DB0C902-CE7F-436A-B80E-602F9A78287D}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="4" destid="6" sourceattachpoint="15" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="3704" y="-967" /&gt;
+      &lt;point x="4603" y="-967" /&gt;
+      &lt;point x="4603" y="-917" /&gt;
+      &lt;point x="5503" y="-917" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="5662" top="-4730" logicalid="21" controlid="8" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{2cf41778-6f9e-424f-92ed-243e6804e05a}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="6903" top="-4065" logicalid="22" controlid="9" masterid="0" hint1="0" hint2="0" width="958" height="2966" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{9DB08BE8-FAA9-4631-A93B-B10E06540167}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="6" destid="8" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="7302" y="-1499" /&gt;
+      &lt;point x="7302" y="-2532" /&gt;
+      &lt;point x="7461" y="-2532" /&gt;
+      &lt;point x="7461" y="-3566" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="5265" top="-8011" logicalid="23" controlid="10" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{d99ef747-76db-44d6-a2c2-28e415642b3a}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="6665" top="-7346" logicalid="24" controlid="11" masterid="0" hint1="0" hint2="0" width="1196" height="3016" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{3F0F65FA-CFD6-43A1-955F-3A8F8EE77D22}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="8" destid="10" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="7461" y="-4730" /&gt;
+      &lt;point x="7461" y="-5788" /&gt;
+      &lt;point x="7064" y="-5788" /&gt;
+      &lt;point x="7064" y="-6847" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="10372" top="-8090" logicalid="25" controlid="12" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{51718412-299c-407d-b54c-8ca32292f674}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="8464" top="-7907" logicalid="26" controlid="13" masterid="0" hint1="0" hint2="0" width="2208" height="878" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{970EF6CE-75E8-4457-AC06-6317738D12E4}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="10" destid="12" sourceattachpoint="15" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="8863" y="-7429" /&gt;
+      &lt;point x="9617" y="-7429" /&gt;
+      &lt;point x="9617" y="-7508" /&gt;
+      &lt;point x="10372" y="-7508" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="10504" top="-5682" logicalid="30" controlid="17" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{e2701003-5267-4e18-86c2-4c5c1c615911}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="11772" top="-7325" logicalid="31" controlid="18" masterid="0" hint1="0" hint2="0" width="931" height="2143" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{54A1A479-2556-43BD-8D1E-55960B19BD67}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="12" destid="17" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="12171" y="-6926" /&gt;
+      &lt;point x="12171" y="-6304" /&gt;
+      &lt;point x="12303" y="-6304" /&gt;
+      &lt;point x="12303" y="-5682" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.2" tooltip="Tarefa Executar SQL" left="10874" top="-2693" logicalid="32" controlid="19" masterid="0" hint1="0" hint2="0" width="3598" height="1164" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobjectstreaminitwrapper binary="000800000e0e00008c040000" /&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{6aabd7be-74ad-4fa5-bd5e-c0dfacfe52b0}" vartype="8" /&gt;
+        &lt;property name="ShowConnectorSource" value="0" vartype="2" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;shape groupshapeid="0" groupnode="0" /&gt;
+  &lt;/ddscontrol&gt;
+  &lt;ddscontrol controlprogid="MSDDS.Polyline" left="11904" top="-4917" logicalid="33" controlid="20" masterid="0" hint1="0" hint2="0" width="1169" height="2724" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0"&gt;
+    &lt;control&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;polyline endtypedst="3" endtypesrc="1" usercolor="32768" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/control&gt;
+    &lt;layoutobject&gt;
+      &lt;ddsxmlobj&gt;
+        &lt;property name="LogicalObject" value="{012FFDA3-345B-44F9-A503-08B14F1DC02E}" vartype="8" /&gt;
+        &lt;property name="Virtual" value="0" vartype="11" /&gt;
+        &lt;property name="VisibleAP" value="0" vartype="3" /&gt;
+      &lt;/ddsxmlobj&gt;
+    &lt;/layoutobject&gt;
+    &lt;connector lineroutestyle="Microsoft.DataWarehouse.Layout.GraphLayout100" sourceid="17" destid="19" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="2" relatedid="0" virtual="0"&gt;
+      &lt;point x="12303" y="-4518" /&gt;
+      &lt;point x="12303" y="-3605" /&gt;
+      &lt;point x="12673" y="-3605" /&gt;
+      &lt;point x="12673" y="-2693" /&gt;
+    &lt;/connector&gt;
+  &lt;/ddscontrol&gt;
+&lt;/dds&gt;&lt;/dwd:Layout&gt;&lt;dwd:PersistedViewPortTop&gt;-9090&lt;/dwd:PersistedViewPortTop&gt;&lt;/dwd:DtsControlFlowDiagram&gt;&lt;/Package&gt;</DTS:Property>
+<DTS:Property DTS:Name="Namespace">dts-designer-1.0</DTS:Property>
+<DTS:Property DTS:Name="ObjectName">package-diagram</DTS:Property>
+<DTS:Property DTS:Name="DTSID">{626B0335-F44E-41D3-A1F3-AB4965ACE262}</DTS:Property>
+<DTS:Property DTS:Name="Description"></DTS:Property>
+<DTS:Property DTS:Name="CreationName"></DTS:Property></DTS:PackageVariable></DTS:Executable>
